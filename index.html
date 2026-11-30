@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHAHRAZ | A Scent of Royalty</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #090909;
+    --gold: #d6bd8b;
+    --cream: #f3eee4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(214,189,139,0.2);
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 32px;
+    letter-spacing: 7px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8)),
+    radial-gradient(ellipse at center, #3b3020 0%, #090909 70%);
+}
+
+.hero small {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 10px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 13vw, 125px);
+    font-weight: 400;
+    letter-spacing: 15px;
+    color: var(--gold);
+}
+
+.hero p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.hero .description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    line-height: 2;
+    max-width: 450px;
+    margin-top: 25px;
+    color: #c2b9a9;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.story p {
+    max-width: 650px;
+    margin: auto;
+    color: #bdb5a8;
+    font-size: 12px;
+    line-height: 2.5;
+    letter-spacing: 0.5px;
+}
+
+.collection {
+    background: #11100e;
+}
+
+.collection-card {
+    border: 1px solid rgba(214,189,139,0.3);
+    max-width: 400px;
+    margin: 35px auto 0;
+    padding: 65px 25px;
+}
+
+.collection-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.collection-card p {
+    font-size: 11px;
+    color: #bdb5a8;
+    margin-top: 15px;
+    line-height: 2;
+}
+
+.contact p {
+    font-size: 12px;
+    color: #bdb5a8;
+    line-height: 2;
+}
+
+footer {
+    border-top: 1px solid rgba(214,189,139,0.2);
+    text-align: center;
+    padding: 30px 15px;
+    color: #918879;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        letter-spacing: 7px;
+    }
+
+    section {
+        padding: 75px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SHAHRAZ</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#collection">Collection</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <small>THE ART OF FRAGRANCE</small>
+    <h1>SHAHRAZ</h1>
+    <p>A Scent of Royalty.</p>
+
+    <div class="description">
+        An expression of elegance, individuality and timeless sophistication.
+        Discover a world where every fragrance tells a story.
+    </div>
+
+    <a href="#collection" class="button">DISCOVER SHAHRAZ</a>
+</section>
+
+<section class="story" id="story">
+    <div class="section-label">BEHIND THE NAME</div>
+    <h2>Beyond Fragrance.</h2>
+
+    <p>
+        SHAHRAZ is a celebration of identity, elegance and personal expression.
+        Created for those who understand that fragrance is more than
+        something you wear — it is an impression you leave behind.
+    </p>
+</section>
+
+<section class="collection" id="collection">
+    <div class="section-label">THE SHAHRAZ EXPERIENCE</div>
+    <h2>Our Collection</h2>
+
+    <div class="collection-card">
+        <h3>Something Exceptional Awaits.</h3>
+        <p>
+            Our fragrance collection is coming soon.
+            A new expression of luxury is on its way.
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-label">GET IN TOUCH</div>
+    <h2>Stay Connected.</h2>
+    <p>
+        For enquiries and brand updates,<br>
+        connect with SHAHRAZ soon.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    © 2026 <span>SHAHRAZ</span>. ALL RIGHTS RESERVED.
+    <br><br>
+    A SCENT OF ROYALTY.
+</footer>
+
+</body>
+</html>
