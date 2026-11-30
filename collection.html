@@ -1,118 +1,222 @@
-grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-.product {
-    text-align: center;
-}
+    <title>The Collection | SHAHRAZ</title>
 
-.product-image {
-    height: 350px;
-    background: linear-gradient(145deg, #252018, #100f0d);
-    border: 1px solid rgba(214,189,139,0.25);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 25px;
-}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.bottle {
-    width: 115px;
-    height: 210px;
-    border: 1px solid var(--gold);
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
-.bottle::before {
-    content: "";
-    position: absolute;
-    top: -35px;
-    width: 35px;
-    height: 35px;
-    background: var(--gold);
-}
+    <style>
+        :root {
+            --gold: #d6bd8b;
+            --dark: #100f0d;
+            --light-gold: #a99f90;
+        }
 
-.bottle span {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 16px;
-    letter-spacing: 3px;
-    color: var(--gold);
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-.product h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 27px;
-    font-weight: 400;
-    color: var(--gold);
-}
+        body {
+            background: var(--dark);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+        }
 
-.product p {
-    font-size: 10px;
-    color: #a99f90;
-    letter-spacing: 2px;
-    margin-top: 12px;
-}
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 8%;
+            border-bottom: 1px solid #30291e;
+        }
 
-.status {
-    display: inline-block;
-    margin-top: 20px;
-    border: 1px solid var(--gold);
-    padding: 10px 20px;
-    color: var(--gold);
-    font-size: 9px;
-    letter-spacing: 2px;
-}
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+            letter-spacing: 5px;
+            color: var(--gold);
+            text-decoration: none;
+        }
 
-.note {
-    text-align: center;
-    padding: 40px 20px 90px;
-}
+        nav {
+            display: flex;
+            gap: 30px;
+        }
 
-.note p {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 28px;
-    color: var(--gold);
-}
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 10px;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
 
-footer {
-    border-top: 1px solid #30291e;
-    padding: 30px 15px;
-    text-align: center;
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: #918879;
-}
+        nav a:hover {
+            color: var(--gold);
+        }
 
-footer span {
-    color: var(--gold);
-}
+        .intro {
+            text-align: center;
+            padding: 100px 20px 70px;
+        }
 
-@media(max-width: 750px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
+        .intro small {
+            color: var(--gold);
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
 
-    nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+        .intro h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 55px;
+            font-weight: 400;
+            color: var(--gold);
+            margin: 20px 0;
+        }
 
-    .products {
-        grid-template-columns: 1fr;
-        max-width: 450px;
-        margin: auto;
-    }
+        .intro p {
+            font-size: 11px;
+            line-height: 2;
+            letter-spacing: 1px;
+            color: var(--light-gold);
+        }
 
-    .product-image {
-        height: 320px;
-    }
-}
-</style>
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 20px 8% 70px;
+        }
+
+        .product {
+            text-align: center;
+        }
+
+        .product-image {
+            height: 350px;
+            background: linear-gradient(145deg, #252018, #100f0d);
+            border: 1px solid rgba(214,189,139,0.25);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .bottle {
+            width: 115px;
+            height: 210px;
+            border: 1px solid var(--gold);
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bottle::before {
+            content: "";
+            position: absolute;
+            top: -35px;
+            width: 35px;
+            height: 35px;
+            background: var(--gold);
+        }
+
+        .bottle span {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 16px;
+            letter-spacing: 3px;
+            color: var(--gold);
+        }
+
+        .product h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 27px;
+            font-weight: 400;
+            color: var(--gold);
+        }
+
+        .product p {
+            font-size: 10px;
+            color: var(--light-gold);
+            letter-spacing: 2px;
+            margin-top: 12px;
+            line-height: 1.8;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 20px;
+            border: 1px solid var(--gold);
+            padding: 10px 20px;
+            color: var(--gold);
+            font-size: 9px;
+            letter-spacing: 2px;
+        }
+
+        .note {
+            text-align: center;
+            padding: 40px 20px 90px;
+        }
+
+        .note p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            color: var(--gold);
+        }
+
+        footer {
+            border-top: 1px solid #30291e;
+            padding: 30px 15px;
+            text-align: center;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #918879;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+
+        @media (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .intro {
+                padding: 75px 20px 50px;
+            }
+
+            .intro h1 {
+                font-size: 43px;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+                margin: auto;
+            }
+
+            .product-image {
+                height: 320px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -130,7 +234,9 @@ footer span {
 
 <section class="intro">
     <small>DISCOVER SHAHRAZ</small>
+
     <h1>The Collection</h1>
+
     <p>
         Fragrance is an art. Every detail matters.<br>
         Explore the world of SHAHRAZ.
@@ -139,31 +245,45 @@ footer span {
 
 <section class="products">
 
- <div class="product">
-    <div class="product-image">
-        <div class="bottle"><span>SHAHRAZ</span></div>
-    </div>
-    <h2>SHAHRAZ VELOUR</h2>
-    <p>AMBER WOODY FLORAL</p>
-    <span class="status">COMING SOON</span>
-</div>
-    </div>
-
+    <!-- SHAHRAZ VELOUR -->
     <div class="product">
         <div class="product-image">
-            <div class="bottle"><span>SHAHRAZ</span></div>
+            <div class="bottle">
+                <span>SHAHRAZ</span>
+            </div>
         </div>
-        <h2>Coming Soon</h2>
-        <p>AN EXPRESSION OF SOPHISTICATION</p>
+
+        <h2>SHAHRAZ VELOUR</h2>
+        <p>AMBER WOODY FLORAL</p>
+
         <span class="status">COMING SOON</span>
     </div>
 
+    <!-- SHAHRAZ MIEL -->
     <div class="product">
         <div class="product-image">
-            <div class="bottle"><span>SHAHRAZ</span></div>
+            <div class="bottle">
+                <span>SHAHRAZ</span>
+            </div>
         </div>
-        <h2>Coming Soon</h2>
-        <p>AN EXPRESSION OF INDIVIDUALITY</p>
+
+        <h2>SHAHRAZ MIEL</h2>
+        <p>SWEET, CREAMY, VANILLA</p>
+
+        <span class="status">COMING SOON</span>
+    </div>
+
+    <!-- SHAHRAZ ÉLAN -->
+    <div class="product">
+        <div class="product-image">
+            <div class="bottle">
+                <span>SHAHRAZ</span>
+            </div>
+        </div>
+
+        <h2>SHAHRAZ ÉLAN</h2>
+        <p>FRUITY, JUICY</p>
+
         <span class="status">COMING SOON</span>
     </div>
 
@@ -179,4 +299,3 @@ footer span {
 
 </body>
 </html>
-    
