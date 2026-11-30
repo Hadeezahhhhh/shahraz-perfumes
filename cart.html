@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shopping Bag | SHAHRAZ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #090909;
+    --gold: #d6bd8b;
+    --cream: #f3eee4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--black);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30291e;
+}
+
+.logo {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: 6px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 25px 110px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.heading small {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+.heading h1 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 65px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+}
+
+.cart-items {
+    border-top: 1px solid #403728;
+}
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid #403728;
+    align-items: center;
+}
+
+.product-image {
+    width: 105px;
+    height: 125px;
+    background: linear-gradient(145deg, #332a1d, #11100e);
+    border: 1px solid #55452e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 2px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.item-details p {
+    color: #aaa194;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.quantity button {
+    background: none;
+    border: 1px solid #55452e;
+    color: var(--gold);
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+}
+
+.remove {
+    display: block;
+    background: none;
+    border: none;
+    color: #a99f90;
+    font-size: 10px;
+    margin-top: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.summary {
+    background: #11100e;
+    border: 1px solid #403728;
+    padding: 30px;
+    height: fit-content;
+}
+
+.summary h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 11px;
+    color: #bdb5a8;
+}
+
+.total {
+    border-top: 1px solid #403728;
+    padding-top: 20px;
+    color: var(--gold);
+    font-size: 15px;
+}
+
+.checkout {
+    display: block;
+    width: 100%;
+    padding: 17px;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.checkout:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.continue {
+    display: block;
+    color: var(--gold);
+    text-align: center;
+    font-size: 10px;
+    margin-top: 25px;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.empty {
+    text-align: center;
+    padding: 60px 15px;
+    color: #aaa194;
+    line-height: 2.5;
+    font-size: 12px;
+}
+
+.empty h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 400;
+}
+
+footer {
+    border-top: 1px solid #30291e;
+    text-align: center;
+    padding: 30px 15px;
+    color: #918879;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">SHAHRAZ</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="collection.html">Collection</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <small>YOUR SELECTION</small>
+        <h1>Shopping Bag</h1>
+    </div>
+
+    <div class="cart-layout">
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <aside class="summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">₦0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span>Calculated at checkout</span>
+            </div>
+
+            <div class="summary-row total">
+                <span>Total</span>
+                <span id="total">₦0</span>
+            </div>
+
+            <button class="checkout" id="checkoutButton" disabled>
+                PROCEED TO CHECKOUT
+            </button>
+
+            <a href="collection.html" class="continue">
+                CONTINUE SHOPPING
+            </a>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 <span>SHAHRAZ</span>. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+const cartItems = document.getElementById("cartItems");
+const subtotalElement = document.getElementById("subtotal");
+const totalElement = document.getElementById("total");
+const checkoutButton = document.getElementById("checkoutButton");
+
+const formatPrice = amount =>
+    "₦" + amount.toLocaleString("en-NG");
+
+function getCart() {
+    return JSON.parse(localStorage.getItem("shahrazCart") || "[]");
+}
+
+function saveCart(cart) {
+    localStorage.setItem("shahrazCart", JSON.stringify(cart));
+}
+
+function updateCart() {
+    const cart = getCart();
+
+    cartItems.innerHTML = "";
+
+    if (cart.length === 0) {
+        cartItems.innerHTML = `
+            <div class="empty">
+                <h2>Your bag is waiting.</h2>
+                <p>You haven't added any fragrances yet.</p>
+            </div>
+        `;
+
+        subtotalElement.textContent = "₦0";
+        totalElement.textContent = "₦0";
+        checkoutButton.disabled = true;
+        return;
+    }
+
+    let subtotal = 0;
+
+    cart.forEach((item, index) => {
+        const quantity = Number(item.quantity) || 1;
+        const price = Number(item.price) || 0;
+        const itemTotal = price * quantity;
+
+        subtotal += itemTotal;
+
+        cartItems.innerHTML += `
+            <div class="cart-item">
+
+                <div class="product-image">
+                    SHAHRAZ
+                </div>
+
+                <div class="item-details">
+
+                    <h3>${escapeHTML(item.name)}</h3>
+
+                    <p>${formatPrice(price)}</p>
+
+                    <div class="quantity">
+                        <button onclick="changeQuantity(${index}, -1)">−</button>
+
+                        <span>${quantity}</span>
+
+                        <button onclick="changeQuantity(${index}, 1)">+</button>
+                    </div>
+
+                    <button class="remove" onclick="removeItem(${index})">
+                        Remove
+                    </button>
+
+                </div>
+
+                <strong>${formatPrice(itemTotal)}</strong>
+
+            </div>
+        `;
+    });
+
+    subtotalElement.textContent = formatPrice(subtotal);
+    totalElement.textContent = formatPrice(subtotal);
+
+    checkoutButton.disabled = false;
+}
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+    })[char]);
+}
+
+function changeQuantity(index, change) {
+    const cart = getCart();
+
+    cart[index].quantity = (Number(cart[index].quantity) || 1) + change;
+
+    if (cart[index].quantity < 1) {
+        cart.splice(index, 1);
+    }
+
+    saveCart(cart);
+    updateCart();
+}
+
+function removeItem(index) {
+    const cart = getCart();
+
+    cart.splice(index, 1);
+
+    saveCart(cart);
+    updateCart();
+}
+
+checkoutButton.addEventListener("click", () => {
+    if (getCart().length > 0) {
+        window.location.href = "checkout.html";
+    }
+});
+
+updateCart();
+</script>
+
+</body>
+</html>
