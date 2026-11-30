@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | SHAHRAZ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #090909;
+    --gold: #d6bd8b;
+    --cream: #f3eee4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--black);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    padding: 25px 7%;
+    border-bottom: 1px solid #30291e;
+    text-align: center;
+}
+
+.logo {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: 6px;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 25px 100px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.heading small {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.heading h1 {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 50px;
+}
+
+h2 {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.form-section {
+    margin-bottom: 40px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 15px;
+    background: #11100e;
+    color: var(--cream);
+    border: 1px solid #403728;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--gold);
+}
+
+select option {
+    background: #11100e;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    margin-bottom: 12px;
+    border: 1px solid #403728;
+    color: #c9c0b2;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.payment-option input {
+    width: auto;
+    margin: 0;
+    accent-color: var(--gold);
+}
+
+.summary {
+    background: #11100e;
+    border: 1px solid #403728;
+    padding: 30px;
+    height: fit-content;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #30291e;
+    font-size: 11px;
+    color: #c9c0b2;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #403728;
+    color: var(--gold);
+    font-size: 15px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 18px;
+    margin-top: 30px;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: var(--cream);
+}
+
+.notice {
+    color: #9c9284;
+    font-size: 10px;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+.back {
+    display: block;
+    color: var(--gold);
+    text-align: center;
+    margin-top: 25px;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+footer {
+    border-top: 1px solid #30291e;
+    padding: 30px;
+    text-align: center;
+    color: #918879;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media(max-width: 750px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">SHAHRAZ</a>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <small>ALMOST YOURS</small>
+        <h1>Checkout</h1>
+    </div>
+
+    <div class="checkout-layout">
+
+        <form id="checkoutForm">
+
+            <section class="form-section">
+                <h2>Customer Details</h2>
+
+                <input type="text" id="name"
+                    placeholder="Full name" required>
+
+                <input type="email" id="email"
+                    placeholder="Email address" required>
+
+                <input type="tel" id="phone"
+                    placeholder="Phone number" required>
+            </section>
+
+            <section class="form-section">
+                <h2>Delivery Information</h2>
+
+                <input type="text" id="address"
+                    placeholder="Street address" required>
+
+                <input type="text" id="city"
+                    placeholder="City" required>
+
+                <select id="state" required>
+                    <option value="">Select state</option>
+                    <option>Abia</option>
+                    <option>Adamawa</option>
+                    <option>Akwa Ibom</option>
+                    <option>Anambra</option>
+                    <option>Bauchi</option>
+                    <option>Bayelsa</option>
+                    <option>Benue</option>
+                    <option>Borno</option>
+                    <option>Cross River</option>
+                    <option>Delta</option>
+                    <option>Ebonyi</option>
+                    <option>Edo</option>
+                    <option>Ekiti</option>
+                    <option>Enugu</option>
+                    <option>Gombe</option>
+                    <option>Imo</option>
+                    <option>Jigawa</option>
+                    <option>Kaduna</option>
+                    <option>Kano</option>
+                    <option>Katsina</option>
+                    <option>Kebbi</option>
+                    <option>Kogi</option>
+                    <option>Kwara</option>
+                    <option>Lagos</option>
+                    <option>Nasarawa</option>
+                    <option>Niger</option>
+                    <option>Ogun</option>
+                    <option>Ondo</option>
+                    <option>Osun</option>
+                    <option>Oyo</option>
+                    <option>Plateau</option>
+                    <option>Rivers</option>
+                    <option>Sokoto</option>
+                    <option>Taraba</option>
+                    <option>Yobe</option>
+                    <option>Zamfara</option>
+                    <option>FCT Abuja</option>
+                </select>
+
+                <textarea id="instructions"
+                    placeholder="Additional delivery instructions (optional)"
+                    rows="3"></textarea>
+            </section>
+
+            <section class="form-section">
+                <h2>Payment Method</h2>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="OPay" required>
+                    OPay
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="PalmPay">
+                    PalmPay
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Moniepoint">
+                    Moniepoint
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Bank Transfer">
+                    Bank Transfer
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Card">
+                    Debit / Credit Card
+                </label>
+            </section>
+
+            <button type="submit" class="submit-button">
+                PLACE ORDER
+            </button>
+
+            <p class="notice">
+                Payment processing and order submission will be connected
+                securely before the website launches.
+            </p>
+
+        </form>
+
+        <aside class="summary">
+
+            <h2>Your Order</h2>
+
+            <div id="orderItems"></div>
+
+            <div class="total">
+                <span>Subtotal</span>
+                <span id="subtotal">₦0</span>
+            </div>
+
+            <p class="notice">
+                Delivery charges will be confirmed separately.
+            </p>
+
+            <a href="cart.html" class="back">
+                ← RETURN TO SHOPPING BAG
+            </a>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 <span>SHAHRAZ</span>. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+const cart = JSON.parse(
+    localStorage.getItem("shahrazCart") || "[]"
+);
+
+const orderItems = document.getElementById("orderItems");
+const subtotalElement = document.getElementById("subtotal");
+
+const formatPrice = amount =>
+    "₦" + amount.toLocaleString("en-NG");
+
+let subtotal = 0;
+
+if (cart.length === 0) {
+    orderItems.innerHTML =
+        '<p class="notice">Your shopping bag is empty.</p>';
+} else {
+    cart.forEach(item => {
+        const quantity = Number(item.quantity) || 1;
+        const price = Number(item.price) || 0;
+        const total = quantity * price;
+
+        subtotal += total;
+
+        const row = document.createElement("div");
+        row.className = "order-item";
+
+        const name = document.createElement("span");
+        name.textContent = `${item.name} × ${quantity}`;
+
+        const amount = document.createElement("span");
+        amount.textContent = formatPrice(total);
+
+        row.append(name, amount);
+        orderItems.appendChild(row);
+    });
+}
+
+subtotalElement.textContent = formatPrice(subtotal);
+
+document.getElementById("checkoutForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (cart.length === 0) {
+        alert("Your shopping bag is empty.");
+        return;
+    }
+
+    alert(
+        "Checkout details captured! Payment and order submission are not active yet. We will connect them before launch."
+    );
+});
+</script>
+
+</body>
+</html>
