@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Story | SHAHRAZ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #090909;
+    --gold: #d6bd8b;
+    --cream: #f3eee4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--black);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30291e;
+}
+
+.logo {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: 6px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(ellipse, #332a1d, #090909 70%);
+}
+
+.hero small {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 10vw, 95px);
+    color: var(--gold);
+    font-weight: 400;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.content p {
+    color: #bdb5a8;
+    font-size: 12px;
+    line-height: 2.7;
+    margin-bottom: 20px;
+}
+
+.values {
+    background: #11100e;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.values h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.value {
+    padding: 25px 15px;
+    border-top: 1px solid rgba(214,189,139,0.4);
+}
+
+.value h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.value p {
+    color: #aaa194;
+    font-size: 11px;
+    line-height: 2.2;
+}
+
+.closing {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.closing p {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 35px;
+}
+
+footer {
+    border-top: 1px solid #30291e;
+    padding: 30px 15px;
+    text-align: center;
+    color: #918879;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content h2 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">SHAHRAZ</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="collection.html">Collection</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <small>THE HOUSE OF SHAHRAZ</small>
+    <h1>Our Story</h1>
+    <p>Luxury is an expression of identity.</p>
+</section>
+
+<section class="content">
+
+    <div class="label">OUR PHILOSOPHY</div>
+
+    <h2>More Than a Fragrance.</h2>
+
+    <p>
+        SHAHRAZ was envisioned as a celebration of individuality,
+        elegance and the art of leaving an impression.
+    </p>
+
+    <p>
+        We believe fragrance is deeply personal. It becomes part
+        of your presence, your memories and the moments people
+        remember long after you have left.
+    </p>
+
+    <p>
+        Our vision is to create fragrances that bring together
+        character, sophistication and an appreciation for the
+        finer details of everyday life.
+    </p>
+
+</section>
+
+<section class="values">
+
+    <div class="label">WHAT DEFINES US</div>
+
+    <h2>The SHAHRAZ Identity</h2>
+
+    <div class="value-grid">
+
+        <div class="value">
+            <h3>Elegance</h3>
+            <p>
+                A timeless appreciation for beauty,
+                refinement and understated luxury.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Individuality</h3>
+            <p>
+                Fragrance as a personal signature.
+                Distinct, expressive and unforgettable.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Artistry</h3>
+            <p>
+                An appreciation for the details
+                that transform fragrance into an experience.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="closing">
+    <p>A Scent of Royalty.</p>
+</section>
+
+<footer>
+    © 2026 <span>SHAHRAZ</span>. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
