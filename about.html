@@ -3,18 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Our Story | SHAHRAZ</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
-:root {
-    --black: #090909;
-    --gold: #d6bd8b;
-    --cream: #f3eee4;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -22,9 +15,14 @@
 }
 
 body {
-    background: var(--black);
-    color: var(--cream);
+    background: #090909;
+    color: #e9dfcf;
     font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 header {
@@ -32,15 +30,14 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #30291e;
+    border-bottom: 1px solid #302719;
 }
 
 .logo {
-    color: var(--gold);
     font-family: 'Cormorant Garamond', serif;
-    font-size: 30px;
-    letter-spacing: 6px;
-    text-decoration: none;
+    font-size: 32px;
+    letter-spacing: 7px;
+    color: #c9ad7a;
 }
 
 nav {
@@ -49,46 +46,40 @@ nav {
 }
 
 nav a {
-    color: var(--cream);
-    text-decoration: none;
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 nav a:hover {
-    color: var(--gold);
+    color: #c9ad7a;
 }
 
 .hero {
-    min-height: 65vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    padding: 120px 20px;
     text-align: center;
-    padding: 60px 20px;
-    background: radial-gradient(ellipse, #332a1d, #090909 70%);
+    background: radial-gradient(ellipse at center, #302719 0%, #090909 70%);
 }
 
-.hero small {
-    color: var(--gold);
-    letter-spacing: 5px;
+.label {
+    color: #c9ad7a;
     font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(55px, 10vw, 95px);
-    color: var(--gold);
-    font-weight: 400;
-    margin: 25px 0;
+    font-weight: 300;
+    letter-spacing: 8px;
 }
 
 .hero p {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 25px;
-    letter-spacing: 2px;
+    color: #c9ad7a;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-top: 20px;
 }
 
 .content {
@@ -98,109 +89,118 @@ nav a:hover {
     text-align: center;
 }
 
-.label {
-    color: var(--gold);
-    font-size: 10px;
-    letter-spacing: 4px;
-    margin-bottom: 25px;
-}
-
 .content h2 {
     font-family: 'Cormorant Garamond', serif;
-    color: var(--gold);
-    font-size: 45px;
-    font-weight: 400;
-    margin-bottom: 25px;
+    font-size: 48px;
+    font-weight: 300;
+    margin-bottom: 30px;
 }
 
 .content p {
-    color: #bdb5a8;
+    color: #aaa195;
     font-size: 12px;
-    line-height: 2.7;
-    margin-bottom: 20px;
+    line-height: 2.5;
+    margin-bottom: 25px;
+}
+
+.divider {
+    width: 55px;
+    height: 1px;
+    background: #c9ad7a;
+    margin: 55px auto;
 }
 
 .values {
-    background: #11100e;
-    padding: 90px 8%;
+    background: #12100d;
+    padding: 90px 7%;
     text-align: center;
 }
 
 .values h2 {
     font-family: 'Cormorant Garamond', serif;
-    color: var(--gold);
-    font-size: 45px;
-    font-weight: 400;
-    margin-bottom: 50px;
+    font-size: 48px;
+    font-weight: 300;
+    margin-bottom: 55px;
 }
 
 .value-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 35px;
-}
-
-.value {
-    padding: 25px 15px;
-    border-top: 1px solid rgba(214,189,139,0.4);
+    max-width: 1000px;
+    margin: auto;
 }
 
 .value h3 {
     font-family: 'Cormorant Garamond', serif;
-    color: var(--gold);
-    font-size: 28px;
+    color: #c9ad7a;
+    font-size: 29px;
     font-weight: 400;
     margin-bottom: 15px;
 }
 
 .value p {
-    color: #aaa194;
+    color: #aaa195;
     font-size: 11px;
     line-height: 2.2;
 }
 
 .closing {
-    text-align: center;
     padding: 100px 20px;
+    text-align: center;
 }
 
-.closing p {
+.closing h2 {
     font-family: 'Cormorant Garamond', serif;
-    color: var(--gold);
-    font-size: 35px;
+    font-size: 45px;
+    font-weight: 300;
+    font-style: italic;
+    color: #c9ad7a;
 }
 
 footer {
-    border-top: 1px solid #30291e;
-    padding: 30px 15px;
+    padding: 40px 20px;
     text-align: center;
-    color: #918879;
+    border-top: 1px solid #302719;
+}
+
+footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #c9ad7a;
+    letter-spacing: 7px;
+    font-weight: 400;
+}
+
+footer p {
+    color: #827b70;
     font-size: 9px;
     letter-spacing: 2px;
+    margin-top: 15px;
 }
 
-footer span {
-    color: var(--gold);
-}
-
-@media(max-width: 700px) {
+@media(max-width: 650px) {
     header {
         flex-direction: column;
         gap: 20px;
     }
 
     nav {
-        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
+        gap: 15px;
     }
 
     .value-grid {
         grid-template-columns: 1fr;
     }
 
-    .content h2 {
-        font-size: 38px;
+    .hero {
+        padding: 100px 15px;
+    }
+
+    .content h2,
+    .values h2 {
+        font-size: 40px;
     }
 }
 </style>
@@ -215,37 +215,45 @@ footer span {
         <a href="index.html">Home</a>
         <a href="about.html">Our Story</a>
         <a href="collection.html">Collection</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="cart.html">Shopping Bag</a>
     </nav>
 </header>
 
 <section class="hero">
-    <small>THE HOUSE OF SHAHRAZ</small>
+    <div class="label">THE HOUSE OF SHAHRAZ</div>
     <h1>Our Story</h1>
-    <p>Luxury is an expression of identity.</p>
+    <p>A SCENT OF ROYALTY</p>
 </section>
 
 <section class="content">
 
-    <div class="label">OUR PHILOSOPHY</div>
+    <div class="label">OUR BEGINNING</div>
 
-    <h2>More Than a Fragrance.</h2>
+    <h2>Born From An Appreciation Of Elegance.</h2>
 
     <p>
-        SHAHRAZ was envisioned as a celebration of individuality,
-        elegance and the art of leaving an impression.
+        SHAHRAZ was imagined from a simple belief:
+        fragrance is more than a beautiful scent.
+        It is an expression of identity, personality
+        and the presence we leave behind.
     </p>
 
     <p>
-        We believe fragrance is deeply personal. It becomes part
-        of your presence, your memories and the moments people
-        remember long after you have left.
+        We envision a world where every fragrance
+        tells a story, every detail carries intention,
+        and luxury is experienced in the most personal way.
     </p>
 
+    <div class="divider"></div>
+
+    <div class="label">OUR VISION</div>
+
+    <h2>More Than A Fragrance.</h2>
+
     <p>
-        Our vision is to create fragrances that bring together
-        character, sophistication and an appreciation for the
-        finer details of everyday life.
+        Our vision is to create memorable fragrance
+        experiences that celebrate individuality,
+        sophistication and timeless elegance.
     </p>
 
 </section>
@@ -261,24 +269,24 @@ footer span {
         <div class="value">
             <h3>Elegance</h3>
             <p>
-                A timeless appreciation for beauty,
+                An appreciation for beauty,
                 refinement and understated luxury.
             </p>
         </div>
 
         <div class="value">
-            <h3>Individuality</h3>
+            <h3>Identity</h3>
             <p>
-                Fragrance as a personal signature.
-                Distinct, expressive and unforgettable.
+                Fragrance as a personal signature
+                and an expression of individuality.
             </p>
         </div>
 
         <div class="value">
-            <h3>Artistry</h3>
+            <h3>Intention</h3>
             <p>
-                An appreciation for the details
-                that transform fragrance into an experience.
+                Thoughtful creativity behind
+                every detail and every experience.
             </p>
         </div>
 
@@ -287,11 +295,13 @@ footer span {
 </section>
 
 <section class="closing">
-    <p>A Scent of Royalty.</p>
+    <h2>Luxury is an impression that lingers.</h2>
 </section>
 
 <footer>
-    © 2026 <span>SHAHRAZ</span>. ALL RIGHTS RESERVED.
+    <h2>SHAHRAZ</h2>
+    <p>A SCENT OF ROYALTY</p>
+    <p>© 2026 SHAHRAZ. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
